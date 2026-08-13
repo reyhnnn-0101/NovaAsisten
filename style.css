@@ -1,0 +1,46 @@
+* { 
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, Sans-Serif;
+  background: #121212;
+  color: white;
+  
+  height: 100vh;
+  overflow: hidden;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  gap: 20px;
+
+}
+h1 {
+  font-size: 30px;
+}
+#status {
+  font-size: 20px;
+  color: #aaaaaa;
+}
+#togglebutton {
+  padding: 14px 40px;
+  
+  font-size: 20px;
+  font-weight: bold;
+  
+  border-block: none;
+  border-radius: 12px;
+  
+  background: #00c853;
+  color: white;
+}
+#togglebutton.nyala {
+  background: #555 !important;
+}
+#togglebutton.mati {
+  background: #00c853 !important;
+}
